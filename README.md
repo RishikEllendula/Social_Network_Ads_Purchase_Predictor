@@ -1,4 +1,4 @@
-# 🤖 WDM — Social Network Ads Purchase Predictor
+# 🤖 Social Network Ads Purchase Predictor
 
 > An end-to-end machine learning pipeline that trains, evaluates, and compares five optimised classifiers on the **Social Network Ads** dataset, backed by an interactive **Streamlit dashboard** for real-time predictions and visual analytics.
 
