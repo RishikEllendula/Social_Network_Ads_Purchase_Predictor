@@ -36,7 +36,7 @@ Key highlights:
 ## Project Structure
 
 ```
-WDM/
+Social_Network_Ads_Purchase_Predictor/
 ├── Social_Network_Ads.csv        # Source dataset (400 rows × 4 cols)
 ├── advanced_ml_analysis.py       # ✅ Main script — trains all 5 models, creates plots
 ├── enhanced_ml_analysis.py       # Original exploratory script (4 models + decision boundaries)
@@ -97,7 +97,7 @@ All six features are standardised with `StandardScaler`.
 ```bash
 # 1. Clone the repository
 git clone <your-repo-url>
-cd WDM
+cd Social_Network_Ads_Purchase_Predictor
 
 # 2. (Recommended) Create a virtual environment
 python -m venv venv
